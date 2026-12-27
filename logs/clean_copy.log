@@ -1,0 +1,94 @@
+n=4 t=0 Emax=4 excess=0
+n=4 t=1 Emax=6 excess=2
+n=5 t=0 Emax=6 excess=0
+n=5 t=1 Emax=7 excess=1
+n=5 t=2 Emax=10 excess=4
+n=6 t=0 Emax=9 excess=0
+n=6 t=1 Emax=10 excess=1
+n=6 t=2 Emax=11 excess=2
+n=6 t=3 Emax=13 excess=4
+n=6 t=4 Emax=15 excess=6
+n=7 t=0 Emax=12 excess=0
+n=7 t=1 Emax=13 excess=1
+n=7 t=2 Emax=14 excess=2
+n=7 t=3 Emax=15 excess=3
+n=7 t=4 Emax=17 excess=5
+n=7 t=5 Emax=19 excess=7
+n=7 t=6 Emax=20 excess=8
+n=7 t=7 Emax=21 excess=9
+n=8 t=0 Emax=16 excess=0
+n=8 t=1 Emax=17 excess=1
+n=8 t=2 Emax=18 excess=2
+n=8 t=3 Emax=19 excess=3
+n=8 t=4 Emax=20 excess=4
+n=8 t=5 Emax=21 excess=5
+n=8 t=6 Emax=24 excess=8
+n=8 t=7 Emax=26 excess=10
+n=8 t=8 Emax=28 excess=12
+first_deficit_k: {'4': 2, '5': 3, '6': 4, '7': 5, '8': 7}
+PASS n=4 t=0: witness e == Emax == 4
+PASS n=4 t=0: witness nu_3 <= t (brute force)
+PASS n=4 t=1: witness e == Emax == 6
+PASS n=4 t=1: witness nu_3 <= t (brute force)
+PASS n=5 t=0: witness e == Emax == 6
+PASS n=5 t=0: witness nu_3 <= t (brute force)
+PASS n=5 t=1: witness e == Emax == 7
+PASS n=5 t=1: witness nu_3 <= t (brute force)
+PASS n=5 t=2: witness e == Emax == 10
+PASS n=5 t=2: witness nu_3 <= t (brute force)
+PASS n=6 t=0: witness e == Emax == 9
+PASS n=6 t=0: witness nu_3 <= t (brute force)
+PASS n=6 t=1: witness e == Emax == 10
+PASS n=6 t=1: witness nu_3 <= t (brute force)
+PASS n=6 t=2: witness e == Emax == 11
+PASS n=6 t=2: witness nu_3 <= t (brute force)
+PASS n=6 t=3: witness e == Emax == 13
+PASS n=6 t=3: witness nu_3 <= t (brute force)
+PASS n=6 t=4: witness e == Emax == 15
+PASS n=6 t=4: witness nu_3 <= t (brute force)
+PASS n=7 t=0: witness e == Emax == 12
+PASS n=7 t=0: witness nu_3 <= t (brute force)
+PASS n=7 t=1: witness e == Emax == 13
+PASS n=7 t=1: witness nu_3 <= t (brute force)
+PASS n=7 t=2: witness e == Emax == 14
+PASS n=7 t=2: witness nu_3 <= t (brute force)
+PASS n=7 t=3: witness e == Emax == 15
+PASS n=7 t=3: witness nu_3 <= t (brute force)
+PASS n=7 t=4: witness e == Emax == 17
+PASS n=7 t=4: witness nu_3 <= t (brute force)
+PASS n=7 t=5: witness e == Emax == 19
+PASS n=7 t=5: witness nu_3 <= t (brute force)
+PASS n=7 t=6: witness e == Emax == 20
+PASS n=7 t=6: witness nu_3 <= t (brute force)
+PASS n=7 t=7: witness e == Emax == 21
+PASS n=7 t=7: witness nu_3 <= t (brute force)
+PASS n=8 t=0: witness e == Emax == 16
+PASS n=8 t=0: witness nu_3 <= t (brute force)
+PASS n=8 t=1: witness e == Emax == 17
+PASS n=8 t=1: witness nu_3 <= t (brute force)
+PASS n=8 t=2: witness e == Emax == 18
+PASS n=8 t=2: witness nu_3 <= t (brute force)
+PASS n=8 t=3: witness e == Emax == 19
+PASS n=8 t=3: witness nu_3 <= t (brute force)
+PASS n=8 t=4: witness e == Emax == 20
+PASS n=8 t=4: witness nu_3 <= t (brute force)
+PASS n=8 t=5: witness e == Emax == 21
+PASS n=8 t=5: witness nu_3 <= t (brute force)
+PASS n=8 t=6: witness e == Emax == 24
+PASS n=8 t=6: witness nu_3 <= t (brute force)
+PASS n=8 t=7: witness e == Emax == 26
+PASS n=8 t=7: witness nu_3 <= t (brute force)
+PASS n=8 t=8: witness e == Emax == 28
+PASS n=8 t=8: witness nu_3 <= t (brute force)
+PASS n=4: Python enumeration table == claimed [4, 6]
+PASS n=5: Python enumeration table == claimed [6, 7, 10]
+PASS n=6: Python enumeration table == claimed [9, 10, 11, 13, 15]
+PASS control: two triangles sharing a vertex: nu_3 == 2 (edge-disjoint)
+PASS control: K4 nu_3 == 1
+PASS control: K5 nu_3 == 2
+PASS control: Sauer r=4 edges == floor(144/4)+18
+PASS control: Sauer r=4 nu_3 <= 17 (deficit >= 1, ILP)
+PASS control: tampered witness (edge removed) has e != Emax
+PASS first_deficit_k == {4:2, 5:3, 6:4, 7:5, 8:7}
+VERIFY PASS
+RUN PASS

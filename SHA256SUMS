@@ -1,0 +1,11 @@
+edfc5320de9962e4051567afffaa2d15de12fdcb8122c517a96e62fc89b7eaf1  ./ADVERSARIAL.md
+fb9aad16f35932aab53a7db0a74dbb83c8cf3b1dce6e5479b633144b1ddd5be2  ./README.md
+d9115e9fcc2480bb3dfe2463f0aa7636b5fc9513c56419075157f5de615d4286  ./SUBMISSION.md
+f22adecbd298afa76cbab9943ff44d829c41d330f6fdaa85ebdfb1c7c5746660  ./code/check.c
+ae802c2e8c2b728fd454707ff3e1208d09e2f6c63fccb548e7390605561af474  ./code/compute.py
+1c40d57b2570d199e3d317cbe08160b5c1ea4f791144e07850a0bb2adbfe154f  ./code/verify.py
+9b753a9a40c73ddc23a6a64d322e5c48ac2c7280377b54059f1024177f770bcd  ./data/results.json
+e75ad074bbb09ee370d1776ec1d2ae34486f1bb56bbbea1b8d85cc08be6dcbba  ./logs/clean_copy.log
+e75ad074bbb09ee370d1776ec1d2ae34486f1bb56bbbea1b8d85cc08be6dcbba  ./logs/run.log
+f786ee49648c99c00e5d70aa25442f902619b6282aaa71afd8e781362ed48a50  ./logs/verify.log
+132dfa3a785f514504d08e4b8a1470eeff754bed2fac3e3b4b617224c5a7c262  ./run.sh
