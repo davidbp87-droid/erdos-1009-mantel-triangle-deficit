@@ -35,8 +35,10 @@ E_max(n,t) for t = 0, 1, 2, … (excess over ⌊n²/4⌋ in parentheses):
 
 "First deficit k" is the smallest k for which some n-vertex graph
 has e(G) ≥ ⌊n²/4⌋ + k but ν₃(G) ≤ k − 1; equivalently the smallest
-k with E_max(n,k−1) ≥ ⌊n²/4⌋ + k. In particular there is no deficit
-at excess k ≤ n − 2 for n ≤ 7, and none at excess k ≤ 6 for n = 8,
+k with E_max(n,k−1) ≥ ⌊n²/4⌋ + k. In particular there is a deficit at excess k = n − 2 for n = 4 to 7
+(first deficit k = 2,3,4,5 respectively), so the no-deficit range there
+is k ≤ n − 3; for n = 8 there is no deficit at excess k ≤ 6
+(corrected sentence after reviewer verdict, 2026-12-27),
 consistent with (but much weaker than) Győri's theorem that
 f(c) = 0 for c < 2 (n odd) and c < 3/2 (n even). The small-n
 thresholds are governed by complete-graph packing, not by Sauer's
